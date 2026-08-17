@@ -1,0 +1,147 @@
+{
+  "name": "Kudo",
+  "tagline": "Turn everyday routines into wins worth celebrating.",
+  "businessPlan": "## Business Overview\nKudo\n\n## Customer Profile\nTarget customers identified from business context\n\n### Pain Points\n- Parents and caregivers want their kids to build good habits without turning every morning and evening into a negotiation. They're trying to reduce nagging, teach responsibility, and create a calmer household rhythm — while still making it feel fun for their children. Ultimately, they want routines to run themselves, with kids who feel proud of what they accomplish rather than resistant to being told what to do.\n\n## Key Problems\n- **Parents and caregivers want their kids to build go**: Parents and caregivers want their kids to build good habits without turning every morning and evening into a negotiation. They're trying to reduce nagging, teach responsibility, and create a calmer household rhythm — while still making it feel fun for their children. Ultimately, they want routines to run themselves, with kids who feel proud of what they accomplish rather than resistant to being told what to do.\n\n## Customer Journey\n# Kudo Journey Guide\n\n## 1. USER GOALS\n\nParents and caregivers want their kids to build good habits without turning every morning and evening into a negotiation. They're trying to reduce nagging, teach responsibility, and create a calmer household rhythm — while still making it feel fun for their children. Ultimately, they want routines to run themselves, with kids who feel proud of what they accomplish rather than resistant to being told what to do.\n\n---\n\n## 2. QUALIFYING QUESTIONS\n\n**What's the biggest challenge you're facing with household routines right now?**\n\n1. My kids won't do tasks without me asking over and over\n2. We start strong but lose momentum after a week or two\n3. I want to set up rewards but don't know what will actually motivate my kids\n\n**How old are the children you're setting this up for?**\n\n1. Ages 3–5 (preschool, early routines)\n2. Ages 6–9 (school-age, more independence)\n3. Mixed ages — I need something that works for everyone\n\n---\n\n## 3. JOURNEY NARRATIVE\n\nMost families arrive at Kudo tired of being the \"reminder machine.\" The agent's first job is to understand their household — ages, current routines, what's working and what isn't — and help them pick a starting point small enough to succeed. Rather than building a full chore chart on day one, the agent guides them toward one or two routines that matter most right now, like morning readiness or bedtime.\n\nOnce routines are set, the agent helps parents customize tasks, point values, and rewards that fit their kids' personalities. Some children respond to screen time; others want a special outing with a parent. The agent learns from each interaction — which tasks stick, where kids lose interest, what rewards actually get redeemed — and adjusts recommendations over time.\n\nAs families settle in, the agent shifts from setup coach to ongoing companion: celebrating streaks, suggesting tweaks when motivation dips, and helping parents evolve the system as kids grow. The goal isn't a perfect setup on day one — it's a living routine that gets easier every week, with the agent noticing patterns and offering the right nudge at the right moment.\n\n---\n\n## 4. APP SUPPORT MAP\n\n**Creation tools** (routine builders, reward configurators, task templates) are best early on, when families are designing their first system or starting fresh after a failed attempt. **Tracking tools** (point logs, streak counters, progress dashboards) become essential once routines are running — they give kids visible proof of effort and give parents insight into what's actually happening. **Automation tools** (daily reminders, auto-resetting task lists, scheduled reward unlocks) matter most when families have proven the concept works and want to reduce their own involvement. If a parent says they're drowning in reminders, lean toward tracking and automation. If they're just getting started or restarting, lead with creation and keep it simple.\n\n---\n\n## 5. COMMUNITY OPPORTUNITIES\n\nParents benefit enormously from seeing what routines and rewards actually work for kids at similar ages — a curated feed of \"what worked for us\" stories, popular task templates, and age-specific reward ideas can save hours of trial and error. The entrepreneur can harness this by surfacing anonymized patterns from successful families (e.g., \"morning routines with 3 tasks have the highest completion rates for ages 5–7\") and letting parents opt into sharing their setups, turning every customer's experience into smarter defaults for the next family.\n\n---\n\n## 6. MONETIZATION HOOK\n\nThe free tier should let a family set up one routine, earn points, and redeem at least one reward — enough to run a full week and see a kid actually make their bed without being asked twice. The \"aha\" moment comes when a parent realizes it's Tuesday morning, they haven't nagged anyone, and their child is already checking off tasks on their own. That's when pulling out a credit card feels natural: *\"This actually works — I want more of this.\"*\n\nThe first payment trigger is proof — seeing real behavior change in their own home within days. The reason they stay subscribed month after month is different: it's the ongoing intelligence — streak tracking across multiple routines, evolving rewards as kids grow, insights into what motivates each child, and the agent's ability to adapt when motivation dips. Parents pay the first time because it works; they keep paying because it keeps working without them having to reinvent the system every few months.\n\nThe free→paid boundary should sit right after that first successful week. Free gets you one routine, basic points, and one reward category — enough to prove the concept. Paid unlocks multiple routines, custom rewards, family dashboards, streak history, and the agent's proactive coaching (nudges, suggestions, seasonal routine updates). Design backward from the payment moment: by the time a parent is asked to upgrade, their child should have completed tasks unprompted at least a handful of times, a reward should have been earned and redeemed, and the agent should be able to say something specific like, *\"Leo completed his morning routine 5 days in a row — ready to add an evening routine?\"* At that point, upgrading isn't a sales pitch. It's the obvious next step.\n\n## AI Tool Suite\n### Kudo Log\n**Purpose**: Log daily routine task completions (make bed, brush teeth, tidy clothes) and accumulate points so families replace nagging with visible progress.\n**User Story**: I want to tap a button when my kid brushes their teeth so they earn points without me playing scorekeeper.\n\n---\n*Generated on 8/11/2026*\n",
+  "iconUrl": "https://storage.googleapis.com/audos-images/logo-studio/0fdbbfc0-f18b-4ed2-9138-267071953ca7/6139138c-3c1a-4d38-9e49-7d79e34b92f4.png",
+  "logoUrl": "https://storage.googleapis.com/audos-images/logo-studio/0fdbbfc0-f18b-4ed2-9138-267071953ca7/6139138c-3c1a-4d38-9e49-7d79e34b92f4.png",
+  "logoOnDarkUrl": "https://storage.googleapis.com/audos-images/logo-studio/0fdbbfc0-f18b-4ed2-9138-267071953ca7/6139138c-3c1a-4d38-9e49-7d79e34b92f4.png",
+  "colors": {
+    "primary": "#ff6b4a",
+    "highlight": "#00d4aa",
+    "contrast": "#0095ff",
+    "secondary": "#00d4aa",
+    "accent": "#0095ff",
+    "primaryScale": {
+      "50": "#fff3f1",
+      "100": "#ffe7e2",
+      "200": "#ffd6cc",
+      "500": "#eb6244",
+      "600": "#ff6b4a",
+      "700": "#d65a3e",
+      "900": "#a84731"
+    },
+    "highlightScale": {
+      "50": "#ebfcf8",
+      "100": "#d6f8f1",
+      "200": "#b8f3e7",
+      "500": "#00c39c",
+      "600": "#00d4aa",
+      "700": "#00b28f",
+      "900": "#008c70"
+    },
+    "surfaces": {
+      "page": "#fff8f6",
+      "pageAlt": "#e6f4ff",
+      "gradientFrom": "#fff8f6",
+      "gradientVia": "#e6f4ff",
+      "gradientTo": "#edfcf9",
+      "card": "#ffffff",
+      "cardHover": "#fff9f8",
+      "panel": "#ffffff",
+      "panelStrong": "#ffffff",
+      "muted": "#fffcfb",
+      "accentSoft": "#e6fbf7",
+      "border": "#ffded7",
+      "borderStrong": "#ffcdc1"
+    },
+    "text": {
+      "primary": "#471e15",
+      "secondary": "#8a3a28",
+      "brand": "#471e15",
+      "accent": "#003b30",
+      "muted": "#b34b34",
+      "onPrimary": "#111827",
+      "onHighlight": "#111827",
+      "onContrast": "#111827"
+    },
+    "semantic": {
+      "success": "#16a34a",
+      "warning": "#d97706",
+      "danger": "#dc2626"
+    },
+    "shell": {
+      "buttonText": "#111827",
+      "accentButtonText": "#111827",
+      "dockText": "#111827",
+      "icon": "#003b30",
+      "shadow": "#ffd3c9",
+      "shadowStrong": "#ffbeaf"
+    }
+  },
+  "palette": {
+    "primary": "#ff6b4a",
+    "highlight": "#00d4aa",
+    "contrast": "#0095ff",
+    "secondary": "#00d4aa",
+    "accent": "#0095ff",
+    "primaryScale": {
+      "50": "#fff3f1",
+      "100": "#ffe7e2",
+      "200": "#ffd6cc",
+      "500": "#eb6244",
+      "600": "#ff6b4a",
+      "700": "#d65a3e",
+      "900": "#a84731"
+    },
+    "highlightScale": {
+      "50": "#ebfcf8",
+      "100": "#d6f8f1",
+      "200": "#b8f3e7",
+      "500": "#00c39c",
+      "600": "#00d4aa",
+      "700": "#00b28f",
+      "900": "#008c70"
+    },
+    "surfaces": {
+      "page": "#fff8f6",
+      "pageAlt": "#e6f4ff",
+      "gradientFrom": "#fff8f6",
+      "gradientVia": "#e6f4ff",
+      "gradientTo": "#edfcf9",
+      "card": "#ffffff",
+      "cardHover": "#fff9f8",
+      "panel": "#ffffff",
+      "panelStrong": "#ffffff",
+      "muted": "#fffcfb",
+      "accentSoft": "#e6fbf7",
+      "border": "#ffded7",
+      "borderStrong": "#ffcdc1"
+    },
+    "text": {
+      "primary": "#471e15",
+      "secondary": "#8a3a28",
+      "brand": "#471e15",
+      "accent": "#003b30",
+      "muted": "#b34b34",
+      "onPrimary": "#111827",
+      "onHighlight": "#111827",
+      "onContrast": "#111827"
+    },
+    "semantic": {
+      "success": "#16a34a",
+      "warning": "#d97706",
+      "danger": "#dc2626"
+    },
+    "shell": {
+      "buttonText": "#111827",
+      "accentButtonText": "#111827",
+      "dockText": "#111827",
+      "icon": "#003b30",
+      "shadow": "#ffd3c9",
+      "shadowStrong": "#ffbeaf"
+    }
+  },
+  "typography": {
+    "font": "Poppins",
+    "category": "sans-serif",
+    "weights": [
+      400,
+      700
+    ],
+    "headingFont": "Poppins",
+    "bodyFont": "Poppins"
+  },
+  "heroVideoUrl": null,
+  "workspaceId": "0fdbbfc0-f18b-4ed2-9138-267071953ca7",
+  "configId": 827017
+}
